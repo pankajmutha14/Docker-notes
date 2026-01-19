@@ -250,7 +250,9 @@ Example :
 
 RUN 'git clone <repo-url>'
 
-RUN 'mvn clean package'
+RUN 'mvn clean package
+this command will run before image creation because i have to run some file before image creation like mvn clean package because it will create the jar file.
+also like i have to update the git project or git clone.
 
 Note: If you specify multiple RUN instructions in Dockerfile, then those will execute in sequential manner.
 
